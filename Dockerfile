@@ -17,7 +17,7 @@ COPY src ./src
 RUN gradle build -x test --no-daemon
 
 # Runtime stage
-FROM eclipse-temurin:17.0.21.1_2-jre
+FROM eclipse-temurin:25.0.5.1_2-jre
 
 WORKDIR /app
 
